@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="primero(), fechas()">
+    <section>
+        <h1>Alta o Renovacio</h1>
+        <form action="#" method="post">
+            <h4>Tipus de solicitud:</h4>
+            <input type="radio" name="selec" id="hacerNueva" value="nueva" checked>
+            <label for="hacerNueva">Fer-me Soci</label>
+            <input type="radio" name="selec" id="renovar">
+            <label for="renovar">Renovar abonament</label><br>
+            <div id="opcion1">
+                <label for="nombre">Nom i cognoms:</label>
+                <input type="text" name="nom" id="nombre">
+            </div>
+            <div id="opcion2">
+                <label for="numsoci">Numero de soci:</label>
+                <input type="text" id="numsoci" pattern="[A-Za-z]{3}[0-9]{3}" title="Format: 3 lletres seguides de 3 números (ex: ABC123)">
+                <label for="data">Data d'alta:</label>
+                <input type="date" name="fecha" id="data">
+                <p id="fechamal">FECHA INCORRECTA</p>
+            </div>
+            <label for="email">Email:</label>
+            <input type="email" name="em" id="email" required>
+            <label for="perfil">Perfil:</label>
+            <select name="datos" id="perfil">
+                <option value="general">General</option>
+                <option value="estudiant">Estudiant</option>
+                <option value="major de 65">Mayor de 65</option>
+            </select>
+            <label for="anys">Anys de abonament:</label>
+            <input type="number" id="anys" name="an" required min="1" max="3">
+            <h4>Seccion D'interes</h4>
+            <div class="cosas">
+                <div class="checklinea">
+                    <input type="checkbox" name="lib" id="libros">
+                    <label for="libros">Llibres</label>
+                </div>
+                <div class="checklinea">
+                    <input type="checkbox" name="jog" id="joguines">
+                    <label for="joguines">Joguines</label>
+                </div>
+                <div class="checklinea">
+                    <input type="checkbox" name="Mat" id="material">
+                    <label for="material">Material Escolar</label>
+                </div>
+            </div>
+            <label for="obs">Observaciones:</label><br>
+            <input type="text" id="obs" placeholder="Escriu qualsevol cosa">
+            <input type="submit" value="Enviar">
+        </form>
+    </section>
+    <script src="fun.js"></script>
+</body>
+</html>
